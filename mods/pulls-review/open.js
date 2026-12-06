@@ -64,7 +64,7 @@ async function official(root, args, page) {
   await openUrl(origin + (page ?? await pageFor(root, args)));
 }
 
-// A space's review is the `review` page of the window's one panel (docs/adr/0011): the request names the space, and the
+// A space's review is the `review` page of the window's one panel: the request names the space, and the
 // panel shows that page. `analyze` reaches the review with the request.
 function herdr(root, page, analyze, space) {
   if (page === "/") throw new Error("Nothing to review on the default branch: pick a diff in the Review bar.");

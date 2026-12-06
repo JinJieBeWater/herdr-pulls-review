@@ -1,4 +1,4 @@
-// A pulls.review review, the one `review` surface of the space panel (docs/adr/0017), showing the active space's. Others ask
+// A pulls.review review, the one `review` surface of the space panel, showing the active space's. Others ask
 // for a page through shared(PANE); all of it comes from the jin.review daemon, on this machine only: a remote space has none.
 
 import { View, div } from "gpui-kit";
@@ -539,7 +539,7 @@ export default class ReviewPanel extends View {
       .child((!this.review
         // As the app's FeedbackLoading.
         ? div().flex_1().min_h(0).when(!this.error, el => el.child(loadingState("mods/review", t, "review-loading", "Loading the review…")))
-        // The diff on the left, the files in the panel's navigation column on the right, at the window's edge (ADR 0013).
+        // The diff on the left, the files in the panel's navigation column on the right, at the window's edge.
         : div().flex_1().min_h(0).child(withNav(t, "review", this.width, { open: this.navShown, head: navHead(this, t), list: fileTree(this, t).size_full(),
           // The group shown's summary over its diff, as the app's group header: its title 13 medium, its words 12.
           content: v_flex().size_full().min_w(0)

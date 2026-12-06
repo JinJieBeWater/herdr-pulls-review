@@ -58,7 +58,7 @@ export function scopeKey(view, e, cx) {
 }
 
 
-// As the toolbar's xs ghost buttons (docs/adr/0013), its words truncating, a chevron at 70%: no fill of its own over the
+// As the toolbar's xs ghost buttons, its words truncating, a chevron at 70%: no fill of its own over the
 // toolbar's, only hovered or while its menu is open. Its box at 12, under the panel head's first tab's (t3-tokens「规则」R1), with
 // a sm button's own padding both sides: its words 22 in, where Files' first crumb has its words.
 function scopeButton(view, t, s) {

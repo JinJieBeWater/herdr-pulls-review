@@ -1,4 +1,4 @@
-// Files and Review's menus (docs/adr/0018), native popups of their own mod: a tree row's, a breadcrumb's folder and Open in's
+// Files and Review's menus, native popups of their own mod: a tree row's, a breadcrumb's folder and Open in's
 // apps. A breadcrumb's folder menu, as T3's FileBreadcrumbs, moves through folders in place, Back on top. Each acts only while
 // the space and tab it was opened on still show (`source`).
 import { svg } from "gpui-kit";

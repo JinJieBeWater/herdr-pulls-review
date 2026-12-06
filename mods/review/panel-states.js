@@ -1,4 +1,4 @@
-// What the Files and Review pages show while there's nothing else to (docs/adr/0013): loading, empty and failed, one way
+// What the Files and Review pages show while there's nothing else to: loading, empty and failed, one way
 // on both. Each paints no background: the panel's shows through.
 import { div, svg } from "gpui-kit";
 import { v_flex, h_flex } from "gpui-base";

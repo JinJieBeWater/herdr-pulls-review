@@ -1,4 +1,4 @@
-// The space panel (docs/adr/0012, 0017): the `panel` column at the window's right, the `panel-body` stack its render slots.
+// The space panel: the `panel` column at the window's right, the `panel-body` stack its render slots.
 // Each space keeps its record in t3.panels (docs/internals/storage.md). Where Herdr's own layout docks the Review extra in its
 // stack instead (no `panel-empty` slot), the host owns the head and these only show the page.
 import { layout, run, spaces, shared, setShared, exec, window } from "herdr";

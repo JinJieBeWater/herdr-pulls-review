@@ -1,4 +1,4 @@
-// A space panel's surfaces (docs/adr/0017, 0018), as T3 Code's rightPanelStore keeps them; pure, panel.js stores the result.
+// A space panel's surfaces, as T3 Code's rightPanelStore keeps them; pure, panel.js stores the result.
 // A tab's `id` is "files" (the generic Files), "review" or `file:<path>` (with `folder`, a folder's tree from there).
 // `born` names one instance, so a mod tells a re-added tab from the one it read for; `reveal` counts picks, as T3's revealRequestId.
 

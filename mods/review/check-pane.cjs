@@ -1122,7 +1122,7 @@ const timers = [], tick = () => timers.splice(0).forEach(f => f(cx));
   pane.width = 1200; draw();
   assert.equal(texts.get("review-scope-label"), "Changes");
   assert.ok(styles["review-scope"].h === 28 && styles["review-scope"].min_w === 0 && styles["review-scope"].flex_shrink === 1 && styles["review-scope-label"].truncate);
-  // A ghost button, as the toolbar's others (docs/adr/0013): no fill of its own over the toolbar's, only hovered or open.
+  // A ghost button, as the toolbar's others: no fill of its own over the toolbar's, only hovered or open.
   assert.equal(styles["review-scope"].bg, undefined);
   // Its box at 12, under the panel head's first tab's box; its padding a sm button's own 10 on both sides, so its words are 22
   // in, where Files' first crumb has its words (check-files.cjs).
@@ -1322,7 +1322,7 @@ const timers = [], tick = () => timers.splice(0).forEach(f => f(cx));
   assert.deepEqual([opened, pane.base, baseEntry().base], [["/worktree"], "/worktree", "/worktree"]);
   delete pane.open; pane.page = base; pane.base = base; pane.width = 500;
   sharedStore.delete("review");
-  // Files asks nothing of Review (ADR 0015): a request left in the retired `review.reveal` picks no file and opens no page.
+  // Files asks nothing of Review: a request left in the retired `review.reveal` picks no file and opens no page.
   {
     const selected = [], opened = []; pane.select = (path) => selected.push(path); pane.open = (page) => opened.push(page);
     sharedStore.set("review.reveal", { space: "s1", file: "new.ts", n: Date.now() + 100 }); draw(); await settled(); draw();

@@ -1,4 +1,4 @@
-// The space panel's navigation column, one for the Files and Review pages (docs/adr/0013), sized as T3's FileExplorerPane.
+// The space panel's navigation column, one for the Files and Review pages, sized as T3's FileExplorerPane.
 // Each page keeps its width (`nav.width`) and whether its column is open (`nav.open`) in its own localStorage.
 import { div } from "gpui-kit";
 import { v_flex, h_flex } from "gpui-base";

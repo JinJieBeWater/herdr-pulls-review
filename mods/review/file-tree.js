@@ -1,4 +1,4 @@
-// The space panel's file tree, one for the Files and Review pages (docs/adr/0013): T3's Pierre tree at its compact density.
+// The space panel's file tree, one for the Files and Review pages: T3's Pierre tree at its compact density.
 import { div, svg } from "gpui-kit";
 import { h_flex } from "gpui-base";
 import { scrollList } from "./list.js";
